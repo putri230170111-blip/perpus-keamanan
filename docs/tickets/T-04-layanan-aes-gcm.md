@@ -25,11 +25,11 @@ Menyediakan layanan enkripsi AES-256-GCM yang dipakai untuk kolom nomor telepon,
 
 ## Checklist Penyelesaian
 
-- [ ] `APP_DATA_KEY` hanya ada di `.env`, tidak ada di kode maupun `.env.example`.
-- [ ] Nonce dibuat acak pada setiap enkripsi.
-- [ ] Seluruh unit test layanan lulus.
-- [ ] Tidak ada algoritma buatan sendiri; hanya fungsi OpenSSL bawaan PHP.
-- [ ] Commit dibuat dan PROGRESS.md diperbarui.
+- [x] `APP_DATA_KEY` hanya ada di `.env`, tidak ada di kode maupun `.env.example`.
+- [x] Nonce dibuat acak pada setiap enkripsi.
+- [x] Seluruh unit test layanan lulus.
+- [x] Tidak ada algoritma buatan sendiri; hanya fungsi OpenSSL bawaan PHP.
+- [x] Commit dibuat dan PROGRESS.md diperbarui.
 
 ## Catatan
 
