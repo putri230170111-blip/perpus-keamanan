@@ -23,7 +23,7 @@ Menyediakan pencarian berdasarkan judul atau pengarang yang aman dari SQL inject
 
 ## Checklist Penyelesaian
 
-- [ ] Pencarian mengembalikan hasil yang benar.
-- [ ] Tidak ada penggabungan string pada kueri mana pun di aplikasi (`grep` pada `DB::raw`, `DB::select`, `whereRaw`).
-- [ ] Test masukan berbahaya lulus.
-- [ ] Commit dibuat dan PROGRESS.md diperbarui.
+- [x] Pencarian mengembalikan hasil yang benar.
+- [x] Tidak ada penggabungan string pada kueri mana pun di aplikasi (`grep` pada `DB::raw`, `DB::select`, `whereRaw`).
+- [x] Test masukan berbahaya lulus.
+- [x] Commit dibuat dan PROGRESS.md diperbarui.

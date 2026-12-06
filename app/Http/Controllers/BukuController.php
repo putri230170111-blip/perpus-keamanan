@@ -7,15 +7,34 @@ use App\Http\Requests\UpdateBukuRequest;
 use App\Models\Buku;
 use Illuminate\Database\QueryException;
 use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
 use Illuminate\View\View;
 
 class BukuController extends Controller
 {
-    public function index(): View
+    public function index(Request $request): View
     {
-        $buku = Buku::query()->orderBy('judul')->paginate(10);
+        $q = trim((string) $request->query('q', ''));
+        $pola = str_replace(['%', '_'], '', $q);
 
-        return view('buku.index', compact('buku'));
+        $buku = Buku::query()
+            ->when($q !== '', function ($query) use ($pola) {
+                if ($pola === '') {
+                    $query->where('id', '=', 0);
+
+                    return;
+                }
+
+                $query->where(function ($query) use ($pola) {
+                    $query->where('judul', 'like', '%'.$pola.'%')
+                        ->orWhere('pengarang', 'like', '%'.$pola.'%');
+                });
+            })
+            ->orderBy('judul')
+            ->paginate(10)
+            ->withQueryString();
+
+        return view('buku.index', compact('buku', 'q'));
     }
 
     public function show(Buku $buku): View

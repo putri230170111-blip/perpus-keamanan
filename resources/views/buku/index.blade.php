@@ -18,6 +18,14 @@
                 </div>
             @endif
 
+            <form method="GET" action="{{ route('buku.index') }}" class="mb-4 flex gap-2">
+                <x-text-input name="q" type="search" class="block w-full" :value="$q" placeholder="Cari judul atau pengarang" />
+                <x-primary-button type="submit">Cari</x-primary-button>
+                @if ($q !== '')
+                    <a href="{{ route('buku.index') }}" class="inline-flex items-center px-4 py-2 bg-gray-200 border border-transparent rounded-md font-semibold text-xs text-gray-700 uppercase">Reset</a>
+                @endif
+            </form>
+
             <div class="bg-white shadow-sm sm:rounded-lg overflow-hidden">
                 <table class="min-w-full divide-y divide-gray-200">
                     <thead class="bg-gray-50">

@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 9 selesai, 0 sedang dikerjakan, 14 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 10 selesai, 0 sedang dikerjakan, 13 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-10](tickets/T-10-pencarian-buku.md)
+**Ticket berikutnya:** [T-11](tickets/T-11-manajemen-anggota.md)
 
 ## Cara Memperbarui
 
@@ -33,12 +33,12 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | [T-07](tickets/T-07-peran-admin.md) | Peran admin: middleware dan helper akses | 2026-12-06 | Middleware `EnsureAdmin` (alias `admin`), navigasi sesuai peran, dan 3 test `PeranAdminTest` lulus (total 29 test). |
 | [T-08](tickets/T-08-profil-anggota.md) | Profil anggota dan kebijakan akses nomor telepon | 2026-12-06 | `UserPolicy`, dekripsi eksplisit, halaman `/profil`, enkripsi ulang, dan test akses telepon selesai (total 34 test). |
 | [T-09](tickets/T-09-crud-buku.md) | CRUD buku (khusus admin) | 2026-12-06 | Controller, request validasi, route admin, view katalog/CRUD, penanganan hapus restrict, dan 5 test CRUD selesai (total 39 test). |
+| [T-10](tickets/T-10-pencarian-buku.md) | Pencarian buku dengan query berparameter | 2026-12-06 | Input pencarian judul/pengarang, query Eloquent berparameter, filter wildcard literal, dan 2 test keamanan pencarian selesai (total 41 test). |
 
 ## Belum Dikerjakan
 
 | Ticket | Judul | Fase | Dependensi |
 | --- | --- | --- | --- |
-| [T-10](tickets/T-10-pencarian-buku.md) | Pencarian buku dengan query berparameter | Fase 3 | T-09 |
 | [T-11](tickets/T-11-manajemen-anggota.md) | Manajemen anggota (khusus admin) | Fase 3 | T-07, T-08 |
 | [T-12](tickets/T-12-peminjaman-daftar-tambah.md) | Peminjaman: daftar dan tambah | Fase 3 | T-07, T-09 |
 | [T-13](tickets/T-13-peminjaman-detail-ubah-hapus.md) | Peminjaman: detail, ubah, kembalikan, hapus | Fase 3 | T-12 |
@@ -67,3 +67,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | T-07 | Buat middleware `EnsureAdmin` (alias `admin`), navigasi sesuai peran, dan feature test akses admin/anggota. |
 | 2026-12-06 | T-08 | Tambah `UserPolicy` untuk akses telepon, metode dekripsi eksplisit, halaman profil, enkripsi ulang dengan nonce baru, dan test keamanan. |
 | 2026-12-06 | T-09 | Tambah CRUD buku berbasis Blade, route admin, validasi, penanganan restrict delete, dan test fitur. |
+| 2026-12-06 | T-10 | Tambah pencarian judul/pengarang berparameter, perlindungan wildcard, dan test input SQL injection. |
