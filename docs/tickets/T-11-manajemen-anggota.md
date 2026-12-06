@@ -23,6 +23,6 @@ Admin dapat melihat dan mengelola seluruh anggota.
 
 ## Checklist Penyelesaian
 
-- [ ] Admin dapat melihat dan mengelola anggota.
-- [ ] Anggota biasa menerima 403 pada seluruh route ini.
-- [ ] Test lulus, commit dibuat, PROGRESS.md diperbarui.
+- [x] Admin dapat melihat dan mengelola anggota.
+- [x] Anggota biasa menerima 403 pada seluruh route ini.
+- [x] Test lulus, commit dibuat, PROGRESS.md diperbarui.

@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 10 selesai, 0 sedang dikerjakan, 13 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 11 selesai, 0 sedang dikerjakan, 12 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-11](tickets/T-11-manajemen-anggota.md)
+**Ticket berikutnya:** [T-12](tickets/T-12-peminjaman-daftar-tambah.md)
 
 ## Cara Memperbarui
 
@@ -34,12 +34,12 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | [T-08](tickets/T-08-profil-anggota.md) | Profil anggota dan kebijakan akses nomor telepon | 2026-12-06 | `UserPolicy`, dekripsi eksplisit, halaman `/profil`, enkripsi ulang, dan test akses telepon selesai (total 34 test). |
 | [T-09](tickets/T-09-crud-buku.md) | CRUD buku (khusus admin) | 2026-12-06 | Controller, request validasi, route admin, view katalog/CRUD, penanganan hapus restrict, dan 5 test CRUD selesai (total 39 test). |
 | [T-10](tickets/T-10-pencarian-buku.md) | Pencarian buku dengan query berparameter | 2026-12-06 | Input pencarian judul/pengarang, query Eloquent berparameter, filter wildcard literal, dan 2 test keamanan pencarian selesai (total 41 test). |
+| [T-11](tickets/T-11-manajemen-anggota.md) | Manajemen anggota (khusus admin) | 2026-12-06 | Controller, route admin, detail telepon via policy, ubah/hapus anggota, larangan hapus diri sendiri, dan 4 test selesai (total 45 test). |
 
 ## Belum Dikerjakan
 
 | Ticket | Judul | Fase | Dependensi |
 | --- | --- | --- | --- |
-| [T-11](tickets/T-11-manajemen-anggota.md) | Manajemen anggota (khusus admin) | Fase 3 | T-07, T-08 |
 | [T-12](tickets/T-12-peminjaman-daftar-tambah.md) | Peminjaman: daftar dan tambah | Fase 3 | T-07, T-09 |
 | [T-13](tickets/T-13-peminjaman-detail-ubah-hapus.md) | Peminjaman: detail, ubah, kembalikan, hapus | Fase 3 | T-12 |
 | [T-14](tickets/T-14-policy-peminjaman-idor.md) | Otorisasi peminjaman dengan Policy (anti-IDOR) | Fase 4 | T-13 |
@@ -68,3 +68,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | T-08 | Tambah `UserPolicy` untuk akses telepon, metode dekripsi eksplisit, halaman profil, enkripsi ulang dengan nonce baru, dan test keamanan. |
 | 2026-12-06 | T-09 | Tambah CRUD buku berbasis Blade, route admin, validasi, penanganan restrict delete, dan test fitur. |
 | 2026-12-06 | T-10 | Tambah pencarian judul/pengarang berparameter, perlindungan wildcard, dan test input SQL injection. |
+| 2026-12-06 | T-11 | Tambah manajemen anggota khusus admin, pembaruan telepon terenkripsi, cascade delete, dan test otorisasi. |

@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AnggotaController;
 use App\Http\Controllers\BukuController;
 use App\Http\Controllers\ProfilController;
 use App\Http\Controllers\ProfileController;
@@ -14,6 +15,11 @@ Route::get('/dashboard', function () {
 })->middleware(['auth'])->name('dashboard');
 
 Route::middleware(['auth', 'admin'])->group(function () {
+    Route::get('/anggota', [AnggotaController::class, 'index'])->name('anggota.index');
+    Route::get('/anggota/{user}', [AnggotaController::class, 'show'])->name('anggota.show');
+    Route::put('/anggota/{user}', [AnggotaController::class, 'update'])->name('anggota.update');
+    Route::delete('/anggota/{user}', [AnggotaController::class, 'destroy'])->name('anggota.destroy');
+
     Route::get('/buku/create', [BukuController::class, 'create'])->name('buku.create');
     Route::post('/buku', [BukuController::class, 'store'])->name('buku.store');
     Route::get('/buku/{buku}/edit', [BukuController::class, 'edit'])->name('buku.edit');
