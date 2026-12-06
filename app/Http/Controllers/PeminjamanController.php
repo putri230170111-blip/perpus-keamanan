@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Http\Requests\StorePeminjamanRequest;
+use App\Http\Requests\UpdatePeminjamanRequest;
 use App\Models\Buku;
 use App\Models\Peminjaman;
 use Illuminate\Http\RedirectResponse;
@@ -71,5 +72,125 @@ class PeminjamanController extends Controller
         return redirect()
             ->route('peminjaman.index')
             ->with('status', 'Peminjaman berhasil dicatat.');
+    }
+
+    public function show(Peminjaman $peminjaman): View
+    {
+        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        $peminjaman->load(['buku', 'user']);
+
+        return view('peminjaman.show', compact('peminjaman'));
+    }
+
+    public function edit(Peminjaman $peminjaman): View
+    {
+        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        $peminjaman->load(['buku', 'user']);
+
+        return view('peminjaman.edit', compact('peminjaman'));
+    }
+
+    public function update(UpdatePeminjamanRequest $request, Peminjaman $peminjaman): RedirectResponse
+    {
+        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        $validated = $request->validated();
+
+        try {
+            DB::transaction(function () use ($validated, $peminjaman, $request) {
+                $peminjaman = Peminjaman::query()
+                    ->with('buku')
+                    ->whereKey($peminjaman->id)
+                    ->lockForUpdate()
+                    ->firstOrFail();
+
+                $buku = Buku::query()
+                    ->whereKey($peminjaman->buku_id)
+                    ->lockForUpdate()
+                    ->firstOrFail();
+
+                $statusLama = $peminjaman->status;
+                $statusBaru = $request->user()->isAdmin()
+                    ? ($validated['status'] ?? $statusLama)
+                    : $statusLama;
+
+                if ($statusLama === 'dipinjam' && $statusBaru === 'dikembalikan') {
+                    $peminjaman->tanggal_kembali = now()->toDateString();
+                    $buku->increment('stok');
+                } elseif ($statusLama === 'dikembalikan' && $statusBaru === 'dipinjam') {
+                    if ($buku->stok < 1) {
+                        throw new RuntimeException('Stok buku habis.');
+                    }
+
+                    $peminjaman->tanggal_kembali = null;
+                    $buku->decrement('stok');
+                }
+
+                $peminjaman->catatan = $validated['catatan'] ?? null;
+                $peminjaman->status = $statusBaru;
+                $peminjaman->save();
+            });
+        } catch (RuntimeException $exception) {
+            return redirect()
+                ->route('peminjaman.edit', $peminjaman)
+                ->withInput()
+                ->with('error', $exception->getMessage());
+        }
+
+        return redirect()
+            ->route('peminjaman.show', $peminjaman)
+            ->with('status', 'Peminjaman berhasil diperbarui.');
+    }
+
+    public function kembalikan(Peminjaman $peminjaman): RedirectResponse
+    {
+        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        DB::transaction(function () use ($peminjaman) {
+            $peminjaman = Peminjaman::query()
+                ->whereKey($peminjaman->id)
+                ->lockForUpdate()
+                ->firstOrFail();
+
+            if ($peminjaman->status === 'dipinjam') {
+                $buku = Buku::query()
+                    ->whereKey($peminjaman->buku_id)
+                    ->lockForUpdate()
+                    ->firstOrFail();
+
+                $peminjaman->status = 'dikembalikan';
+                $peminjaman->tanggal_kembali = now()->toDateString();
+                $peminjaman->save();
+                $buku->increment('stok');
+            }
+        });
+
+        return redirect()
+            ->route('peminjaman.show', $peminjaman)
+            ->with('status', 'Buku berhasil dikembalikan.');
+    }
+
+    public function destroy(Peminjaman $peminjaman): RedirectResponse
+    {
+        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        DB::transaction(function () use ($peminjaman) {
+            $peminjaman = Peminjaman::query()
+                ->whereKey($peminjaman->id)
+                ->lockForUpdate()
+                ->firstOrFail();
+
+            if ($peminjaman->status === 'dipinjam') {
+                $buku = Buku::query()
+                    ->whereKey($peminjaman->buku_id)
+                    ->lockForUpdate()
+                    ->firstOrFail();
+
+                $buku->increment('stok');
+            }
+
+            $peminjaman->delete();
+        });
+
+        return redirect()
+            ->route('peminjaman.index')
+            ->with('status', 'Peminjaman berhasil dihapus.');
     }
 }

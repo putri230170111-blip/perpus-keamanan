@@ -27,6 +27,7 @@
                             <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Tanggal Pinjam</th>
                             <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Status</th>
                             <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Catatan</th>
+                            <th class="px-6 py-3"></th>
                         </tr>
                     </thead>
                     <tbody class="bg-white divide-y divide-gray-200">
@@ -39,6 +40,9 @@
                                 <td class="px-6 py-4">{{ $item->tanggal_pinjam->format('d-m-Y') }}</td>
                                 <td class="px-6 py-4">{{ $item->status }}</td>
                                 <td class="px-6 py-4">{{ $item->catatan }}</td>
+                                <td class="px-6 py-4 text-right">
+                                    <a href="{{ route('peminjaman.show', $item) }}" class="text-indigo-600">Detail</a>
+                                </td>
                             </tr>
                         @endforeach
                     </tbody>

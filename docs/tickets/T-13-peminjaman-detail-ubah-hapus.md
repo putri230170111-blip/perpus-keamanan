@@ -23,7 +23,7 @@ Melengkapi siklus CRUD peminjaman dengan halaman berbasis ID di URL.
 
 ## Checklist Penyelesaian
 
-- [ ] Detail, ubah, kembalikan, dan hapus berfungsi untuk pemilik data.
-- [ ] Stok konsisten setelah pengembalian dan penghapusan.
-- [ ] Seluruh titik yang perlu otorisasi sudah ditandai TODO T-14.
-- [ ] Commit dibuat, PROGRESS.md diperbarui.
+- [x] Detail, ubah, kembalikan, dan hapus berfungsi untuk pemilik data.
+- [x] Stok konsisten setelah pengembalian dan penghapusan.
+- [x] Seluruh titik yang perlu otorisasi sudah ditandai TODO T-14.
+- [x] Commit dibuat, PROGRESS.md diperbarui.
