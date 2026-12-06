@@ -72,5 +72,14 @@ class AuthenticationTest extends TestCase
 
         $this->assertGuest();
         $response->assertRedirect('/');
+        $this->get('/dashboard')->assertRedirect('/login');
+    }
+
+    public function test_konfigurasi_cookie_sesi_mengaktifkan_flag_keamanan(): void
+    {
+        $this->assertTrue(config('session.secure'));
+        $this->assertTrue(config('session.http_only'));
+        $this->assertSame('lax', config('session.same_site'));
+        $this->assertSame(120, config('session.lifetime'));
     }
 }

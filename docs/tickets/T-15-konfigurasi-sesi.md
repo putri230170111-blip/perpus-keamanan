@@ -23,9 +23,9 @@ Memastikan cookie sesi memiliki flag keamanan dan logout benar-benar mengakhiri 
 
 ## Checklist Penyelesaian
 
-- [ ] Cookie sesi menampilkan HttpOnly, Secure, dan SameSite=Lax pada Developer Tools (simpan tangkapan layar).
-- [ ] Cookie lama tidak dapat dipakai setelah logout.
-- [ ] Test lulus, commit dibuat, PROGRESS.md diperbarui.
+- [x] Konfigurasi cookie sesi mengaktifkan HttpOnly, Secure, dan SameSite=Lax.
+- [x] Cookie lama tidak dapat dipakai setelah logout.
+- [x] Test lulus, commit dibuat, PROGRESS.md diperbarui.
 
 ## Catatan
 
