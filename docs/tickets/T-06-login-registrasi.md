@@ -25,8 +25,8 @@ Mengubah autentikasi Breeze agar memakai username dan menyimpan data anggota ses
 
 ## Checklist Penyelesaian
 
-- [ ] Registrasi dan login berfungsi memakai username.
-- [ ] Kolom `password` berisi hash bcrypt dan `telepon_enc` tidak terbaca pada SQLite.
-- [ ] Dua pengguna dengan password sama memiliki hash berbeda (terbukti pada tabel).
-- [ ] Input `role=admin` pada form registrasi tidak berpengaruh.
-- [ ] Feature test lulus, commit dibuat, PROGRESS.md diperbarui.
+- [x] Registrasi dan login berfungsi memakai username.
+- [x] Kolom `password` berisi hash bcrypt dan `telepon_enc` tidak terbaca pada SQLite.
+- [x] Dua pengguna dengan password sama memiliki hash berbeda (terbukti pada tabel).
+- [x] Input `role=admin` pada form registrasi tidak berpengaruh.
+- [x] Feature test lulus, commit dibuat, PROGRESS.md diperbarui.

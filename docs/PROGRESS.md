@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 5 selesai, 0 sedang dikerjakan, 18 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 6 selesai, 0 sedang dikerjakan, 17 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-06](tickets/T-06-login-registrasi.md)
+**Ticket berikutnya:** [T-07](tickets/T-07-peran-admin.md)
 
 ## Cara Memperbarui
 
@@ -29,12 +29,12 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | [T-03](tickets/T-03-migrasi-basis-data.md) | Migrasi basis data: users, buku, peminjaman | 2026-12-06 | Migrasi `users`, `buku`, dan `peminjaman` selesai, `PRAGMA foreign_keys = 1` terverifikasi (test Breeze `email` menunggu T-05/T-06). |
 | [T-04](tickets/T-04-layanan-aes-gcm.md) | Layanan enkripsi AES-GCM dan kunci data | 2026-12-06 | `config/crypto.php`, `AesGcmService` (AES-256-GCM OpenSSL), `APP_DATA_KEY` di `.env`, dan 6 unit test layanan lulus. |
 | [T-05](tickets/T-05-model-factory-seeder.md) | Model, relasi, factory, dan seeder akun uji | 2026-12-06 | Model `User`, `Buku`, `Peminjaman`, factory, dan `DatabaseSeeder` (3 akun uji, 15 buku, 4 peminjaman) selesai. |
+| [T-06](tickets/T-06-login-registrasi.md) | Login berbasis username dan registrasi anggota | 2026-12-06 | Login & registrasi memakai `username`, `telepon` terenkripsi AES-GCM, fitur email/reset dihapus, 26 test lulus. |
 
 ## Belum Dikerjakan
 
 | Ticket | Judul | Fase | Dependensi |
 | --- | --- | --- | --- |
-| [T-06](tickets/T-06-login-registrasi.md) | Login berbasis username dan registrasi anggota | Fase 1 | T-05 |
 | [T-07](tickets/T-07-peran-admin.md) | Peran admin: middleware dan helper akses | Fase 1 | T-06 |
 | [T-08](tickets/T-08-profil-anggota.md) | Profil anggota dan kebijakan akses nomor telepon | Fase 2 | T-06, T-07 |
 | [T-09](tickets/T-09-crud-buku.md) | CRUD buku (khusus admin) | Fase 3 | T-07 |
@@ -63,3 +63,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | T-03 | Ubah migrasi `users` dan buat migrasi `buku` serta `peminjaman` dengan FK SQLite aktif. |
 | 2026-12-06 | T-04 | Tambah `config/crypto.php`, `AesGcmService` (AES-256-GCM OpenSSL), `APP_DATA_KEY` di `.env`, dan `AesGcmServiceTest`. |
 | 2026-12-06 | T-05 | Perbarui `User`, buat model `Buku` & `Peminjaman`, factory data fiktif, dan `DatabaseSeeder` (akun uji via `.env`). |
+| 2026-12-06 | T-06 | Sesuaikan login & registrasi ke `username`, enkripsi telepon pada registrasi, hapus verifikasi email/reset password, dan feature test lulus. |

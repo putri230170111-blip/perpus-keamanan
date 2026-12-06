@@ -10,7 +10,7 @@ use Illuminate\Validation\Rule;
 class ProfileUpdateRequest extends FormRequest
 {
     /**
-     * Get the validation rules that apply to the request.
+     * Aturan validasi pembaruan profil dasar.
      *
      * @return array<string, ValidationRule|array<mixed>|string>
      */
@@ -18,12 +18,11 @@ class ProfileUpdateRequest extends FormRequest
     {
         return [
             'name' => ['required', 'string', 'max:255'],
-            'email' => [
+            'username' => [
                 'required',
                 'string',
-                'lowercase',
-                'email',
-                'max:255',
+                'alpha_dash',
+                'max:50',
                 Rule::unique(User::class)->ignore($this->user()->id),
             ],
         ];
