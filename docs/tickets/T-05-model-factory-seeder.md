@@ -25,8 +25,8 @@ Menyiapkan model Eloquent beserta data uji fiktif, termasuk tiga akun untuk peng
 
 ## Checklist Penyelesaian
 
-- [ ] `php artisan migrate:fresh --seed` berhasil.
-- [ ] Tiga akun uji terbentuk dan role-nya benar.
-- [ ] Hash `anggota_a` dan `anggota_b` berbeda walaupun password sama.
-- [ ] Tidak ada password tertulis di kode atau di repositori.
-- [ ] Commit dibuat dan PROGRESS.md diperbarui.
+- [x] `php artisan migrate:fresh --seed` berhasil.
+- [x] Tiga akun uji terbentuk dan role-nya benar.
+- [x] Hash `anggota_a` dan `anggota_b` berbeda walaupun password sama.
+- [x] Tidak ada password tertulis di kode atau di repositori.
+- [x] Commit dibuat dan PROGRESS.md diperbarui.

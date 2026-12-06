@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 4 selesai, 0 sedang dikerjakan, 19 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 5 selesai, 0 sedang dikerjakan, 18 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-05](tickets/T-05-model-factory-seeder.md)
+**Ticket berikutnya:** [T-06](tickets/T-06-login-registrasi.md)
 
 ## Cara Memperbarui
 
@@ -28,12 +28,12 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | [T-02](tickets/T-02-pasang-breeze.md) | Pasang Laravel Breeze (stack Blade) | 2026-12-06 | Laravel Breeze v2.4.2 (stack Blade), build aset Vite, `config/hashing.php` (bcrypt 12 putaran), dan 25 test lulus. |
 | [T-03](tickets/T-03-migrasi-basis-data.md) | Migrasi basis data: users, buku, peminjaman | 2026-12-06 | Migrasi `users`, `buku`, dan `peminjaman` selesai, `PRAGMA foreign_keys = 1` terverifikasi (test Breeze `email` menunggu T-05/T-06). |
 | [T-04](tickets/T-04-layanan-aes-gcm.md) | Layanan enkripsi AES-GCM dan kunci data | 2026-12-06 | `config/crypto.php`, `AesGcmService` (AES-256-GCM OpenSSL), `APP_DATA_KEY` di `.env`, dan 6 unit test layanan lulus. |
+| [T-05](tickets/T-05-model-factory-seeder.md) | Model, relasi, factory, dan seeder akun uji | 2026-12-06 | Model `User`, `Buku`, `Peminjaman`, factory, dan `DatabaseSeeder` (3 akun uji, 15 buku, 4 peminjaman) selesai. |
 
 ## Belum Dikerjakan
 
 | Ticket | Judul | Fase | Dependensi |
 | --- | --- | --- | --- |
-| [T-05](tickets/T-05-model-factory-seeder.md) | Model, relasi, factory, dan seeder akun uji | Fase 1 | T-03, T-04 |
 | [T-06](tickets/T-06-login-registrasi.md) | Login berbasis username dan registrasi anggota | Fase 1 | T-05 |
 | [T-07](tickets/T-07-peran-admin.md) | Peran admin: middleware dan helper akses | Fase 1 | T-06 |
 | [T-08](tickets/T-08-profil-anggota.md) | Profil anggota dan kebijakan akses nomor telepon | Fase 2 | T-06, T-07 |
@@ -62,3 +62,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | T-02 | Pasang Laravel Breeze v2.4.2 (Blade), build Vite, publikasi `config/hashing.php` (bcrypt 12 putaran). |
 | 2026-12-06 | T-03 | Ubah migrasi `users` dan buat migrasi `buku` serta `peminjaman` dengan FK SQLite aktif. |
 | 2026-12-06 | T-04 | Tambah `config/crypto.php`, `AesGcmService` (AES-256-GCM OpenSSL), `APP_DATA_KEY` di `.env`, dan `AesGcmServiceTest`. |
+| 2026-12-06 | T-05 | Perbarui `User`, buat model `Buku` & `Peminjaman`, factory data fiktif, dan `DatabaseSeeder` (akun uji via `.env`). |
