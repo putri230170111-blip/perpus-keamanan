@@ -23,6 +23,6 @@ Memisahkan hak akses admin dan anggota di sisi server.
 
 ## Checklist Penyelesaian
 
-- [ ] Route admin tidak bisa diakses anggota walaupun URL diketik langsung.
-- [ ] Test akses admin dan anggota lulus.
-- [ ] Commit dibuat dan PROGRESS.md diperbarui.
+- [x] Route admin tidak bisa diakses anggota walaupun URL diketik langsung.
+- [x] Test akses admin dan anggota lulus.
+- [x] Commit dibuat dan PROGRESS.md diperbarui.
