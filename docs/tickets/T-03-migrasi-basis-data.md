@@ -24,11 +24,11 @@ Membentuk skema SQLite sesuai PRD, lengkap dengan kunci asing dan indeks.
 
 ## Checklist Penyelesaian
 
-- [ ] `php artisan migrate:fresh` berhasil tanpa galat.
-- [ ] Skema pada SQLite sesuai PRD (periksa dengan `php artisan db:table users`, `buku`, dan `peminjaman`).
-- [ ] Kunci asing aktif: `DB::select('PRAGMA foreign_keys')` pada `php artisan tinker` mengembalikan nilai 1.
-- [ ] Commit dibuat.
-- [ ] PROGRESS.md diperbarui.
+- [x] `php artisan migrate:fresh` berhasil tanpa galat.
+- [x] Skema pada SQLite sesuai PRD (periksa dengan `php artisan db:table users`, `buku`, dan `peminjaman`).
+- [x] Kunci asing aktif: `DB::select('PRAGMA foreign_keys')` pada `php artisan tinker` mengembalikan nilai 1.
+- [x] Commit dibuat.
+- [x] PROGRESS.md diperbarui.
 
 ## Catatan
 

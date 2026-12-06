@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 2 selesai, 0 sedang dikerjakan, 21 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 3 selesai, 0 sedang dikerjakan, 20 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-03](tickets/T-03-migrasi-basis-data.md)
+**Ticket berikutnya:** [T-04](tickets/T-04-layanan-aes-gcm.md)
 
 ## Cara Memperbarui
 
@@ -26,12 +26,12 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | --- | --- | --- | --- |
 | [T-01](tickets/T-01-inisialisasi-project.md) | Inisialisasi project Laravel, SQLite, dan Git | 2026-12-06 | Project Laravel 13.11.0 dengan SQLite, `.env`, `.env.example`, `.gitignore`, dan commit awal Git selesai. |
 | [T-02](tickets/T-02-pasang-breeze.md) | Pasang Laravel Breeze (stack Blade) | 2026-12-06 | Laravel Breeze v2.4.2 (stack Blade), build aset Vite, `config/hashing.php` (bcrypt 12 putaran), dan 25 test lulus. |
+| [T-03](tickets/T-03-migrasi-basis-data.md) | Migrasi basis data: users, buku, peminjaman | 2026-12-06 | Migrasi `users`, `buku`, dan `peminjaman` selesai, `PRAGMA foreign_keys = 1` terverifikasi (test Breeze `email` menunggu T-05/T-06). |
 
 ## Belum Dikerjakan
 
 | Ticket | Judul | Fase | Dependensi |
 | --- | --- | --- | --- |
-| [T-03](tickets/T-03-migrasi-basis-data.md) | Migrasi basis data: users, buku, peminjaman | Fase 1 | T-02 |
 | [T-04](tickets/T-04-layanan-aes-gcm.md) | Layanan enkripsi AES-GCM dan kunci data | Fase 2 | T-01 |
 | [T-05](tickets/T-05-model-factory-seeder.md) | Model, relasi, factory, dan seeder akun uji | Fase 1 | T-03, T-04 |
 | [T-06](tickets/T-06-login-registrasi.md) | Login berbasis username dan registrasi anggota | Fase 1 | T-05 |
@@ -60,3 +60,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | - | Dokumentasi disusun ulang untuk Laravel dan SQLite (PRD v2.0, ticket, AGENTS.md). |
 | 2026-12-06 | T-01 | Inisialisasi project Laravel, konfigurasi SQLite, `.env.example`, `.gitignore`, dan commit awal Git. |
 | 2026-12-06 | T-02 | Pasang Laravel Breeze v2.4.2 (Blade), build Vite, publikasi `config/hashing.php` (bcrypt 12 putaran). |
+| 2026-12-06 | T-03 | Ubah migrasi `users` dan buat migrasi `buku` serta `peminjaman` dengan FK SQLite aktif. |
