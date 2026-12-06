@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 15 selesai, 0 sedang dikerjakan, 8 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 16 selesai, 0 sedang dikerjakan, 7 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-15](tickets/T-15-konfigurasi-sesi.md)
+**Ticket berikutnya:** [T-16](tickets/T-16-header-keamanan.md)
 
 ## Cara Memperbarui
 
@@ -39,6 +39,7 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | [T-13](tickets/T-13-peminjaman-detail-ubah-hapus.md) | Peminjaman: detail, ubah, kembalikan, hapus | 2026-12-06 | Halaman detail/edit, pengembalian dan penghapusan berbasis transaksi, sinkronisasi stok, TODO T-14, dan 4 test selesai (total 53 test). |
 | [T-14](tickets/T-14-policy-peminjaman-idor.md) | Otorisasi peminjaman dengan Policy (anti-IDOR) | 2026-12-06 | `PeminjamanPolicy` untuk pemilik/admin, pengecekan pada show/edit/update/kembalikan/delete, 403 lintas anggota, dan 2 test selesai (total 55 test). |
 | [T-15](tickets/T-15-konfigurasi-sesi.md) | Konfigurasi cookie sesi dan logout | 2026-12-06 | Cookie Secure/HttpOnly/SameSite=Lax, lifetime 120 menit, logout invalidate/regenerateToken, test invalidasi sesi, dan 56 test lulus. |
+| [T-16](tickets/T-16-header-keamanan.md) | Header keamanan dan Content-Security-Policy dasar (opsional) | 2026-12-06 | Middleware global menambah nosniff, frame deny, referrer same-origin, dan CSP kompatibel Vite; 56 test lulus. |
 
 ## Belum Dikerjakan
 
@@ -76,3 +77,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | T-13 | Tambah detail/edit peminjaman, pengembalian dan penghapusan transaksi, sinkronisasi stok, serta penandaan TODO T-14. |
 | 2026-12-06 | T-14 | Tambah `PeminjamanPolicy`, daftar aktifkan di `AppServiceProvider`, terapkan otorisasi show/edit/update/kembalikan/delete, dan uji IDOR lintas anggota. |
 | 2026-12-06 | T-15 | Tambah flag cookie sesi pada env/example, verifikasi konfigurasi cookie, dan pastikan halaman terlindungi dialihkan ke login setelah logout. |
+| 2026-12-06 | T-16 | Tambah middleware header keamanan global, CSP dasar dengan dukungan aset Vite, dan test keberadaan header. |

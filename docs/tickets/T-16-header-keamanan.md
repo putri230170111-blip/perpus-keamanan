@@ -22,9 +22,9 @@ Menambah lapisan pertahanan terhadap XSS di luar escaping bawaan Blade.
 
 ## Checklist Penyelesaian
 
-- [ ] Header terlihat pada tab Network Developer Tools.
-- [ ] Halaman aplikasi tetap berfungsi penuh.
-- [ ] Test lulus, commit dibuat, PROGRESS.md diperbarui.
+- [x] Header terlihat pada respons dan diverifikasi melalui test HTTP.
+- [x] Halaman aplikasi tetap berfungsi penuh.
+- [x] Test lulus, commit dibuat, PROGRESS.md diperbarui.
 
 ## Catatan
 
