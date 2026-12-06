@@ -24,8 +24,8 @@ Menyediakan kerangka autentikasi (login, logout, sesi, proteksi CSRF) yang akan 
 
 ## Checklist Penyelesaian
 
-- [ ] Halaman `/login` dan `/register` bawaan Breeze dapat dibuka.
-- [ ] `php artisan test` lulus.
-- [ ] Driver hash terkonfirmasi `bcrypt` dengan 12 putaran.
-- [ ] Commit dibuat dengan pesan yang jelas.
-- [ ] PROGRESS.md diperbarui.
+- [x] Halaman `/login` dan `/register` bawaan Breeze dapat dibuka.
+- [x] `php artisan test` lulus.
+- [x] Driver hash terkonfirmasi `bcrypt` dengan 12 putaran.
+- [x] Commit dibuat dengan pesan yang jelas.
+- [x] PROGRESS.md diperbarui.
