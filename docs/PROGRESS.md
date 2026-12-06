@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 11 selesai, 0 sedang dikerjakan, 12 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 12 selesai, 0 sedang dikerjakan, 11 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-12](tickets/T-12-peminjaman-daftar-tambah.md)
+**Ticket berikutnya:** [T-13](tickets/T-13-peminjaman-detail-ubah-hapus.md)
 
 ## Cara Memperbarui
 
@@ -18,7 +18,7 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 
 | Ticket | Judul | Mulai | Catatan |
 | --- | --- | --- | --- |
-| _kosong_ | | | |
+| - | Tidak ada ticket sedang dikerjakan | - | Menunggu konfirmasi pengguna sebelum memulai ticket berikutnya |
 
 ## Selesai
 
@@ -35,12 +35,12 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | [T-09](tickets/T-09-crud-buku.md) | CRUD buku (khusus admin) | 2026-12-06 | Controller, request validasi, route admin, view katalog/CRUD, penanganan hapus restrict, dan 5 test CRUD selesai (total 39 test). |
 | [T-10](tickets/T-10-pencarian-buku.md) | Pencarian buku dengan query berparameter | 2026-12-06 | Input pencarian judul/pengarang, query Eloquent berparameter, filter wildcard literal, dan 2 test keamanan pencarian selesai (total 41 test). |
 | [T-11](tickets/T-11-manajemen-anggota.md) | Manajemen anggota (khusus admin) | 2026-12-06 | Controller, route admin, detail telepon via policy, ubah/hapus anggota, larangan hapus diri sendiri, dan 4 test selesai (total 45 test). |
+| [T-12](tickets/T-12-peminjaman-daftar-tambah.md) | Peminjaman: daftar dan tambah | 2026-12-06 | Daftar berbasis peran, pencatatan transaksi dengan penguncian stok, `user_id` dari sesi, escape catatan Blade, dan 4 test selesai (total 49 test). |
 
 ## Belum Dikerjakan
 
 | Ticket | Judul | Fase | Dependensi |
 | --- | --- | --- | --- |
-| [T-12](tickets/T-12-peminjaman-daftar-tambah.md) | Peminjaman: daftar dan tambah | Fase 3 | T-07, T-09 |
 | [T-13](tickets/T-13-peminjaman-detail-ubah-hapus.md) | Peminjaman: detail, ubah, kembalikan, hapus | Fase 3 | T-12 |
 | [T-14](tickets/T-14-policy-peminjaman-idor.md) | Otorisasi peminjaman dengan Policy (anti-IDOR) | Fase 4 | T-13 |
 | [T-15](tickets/T-15-konfigurasi-sesi.md) | Konfigurasi cookie sesi dan logout | Fase 4 | T-06 |
@@ -69,3 +69,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | T-09 | Tambah CRUD buku berbasis Blade, route admin, validasi, penanganan restrict delete, dan test fitur. |
 | 2026-12-06 | T-10 | Tambah pencarian judul/pengarang berparameter, perlindungan wildcard, dan test input SQL injection. |
 | 2026-12-06 | T-11 | Tambah manajemen anggota khusus admin, pembaruan telepon terenkripsi, cascade delete, dan test otorisasi. |
+| 2026-12-06 | T-12 | Tambah daftar dan pencatatan peminjaman, pembatasan anggota, transaksi stok, validasi stok tersedia, escape XSS, dan test fitur. |

@@ -23,7 +23,7 @@ Anggota dapat mencatat peminjaman dan melihat riwayat miliknya; admin melihat se
 
 ## Checklist Penyelesaian
 
-- [ ] Anggota hanya melihat peminjaman miliknya pada daftar.
-- [ ] Stok berkurang saat peminjaman dibuat dan tidak bisa negatif.
-- [ ] `user_id` tidak dapat dipalsukan lewat input form.
-- [ ] Test lulus, commit dibuat, PROGRESS.md diperbarui.
+- [x] Anggota hanya melihat peminjaman miliknya pada daftar.
+- [x] Stok berkurang saat peminjaman dibuat dan tidak bisa negatif.
+- [x] `user_id` tidak dapat dipalsukan lewat input form.
+- [x] Test lulus, commit dibuat, PROGRESS.md diperbarui.
