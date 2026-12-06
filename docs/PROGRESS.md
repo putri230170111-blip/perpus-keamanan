@@ -1,0 +1,61 @@
+# PROGRESS
+
+Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
+
+**Ringkasan:** 1 selesai, 0 sedang dikerjakan, 22 belum dikerjakan (dari 23 ticket).
+
+**Ticket berikutnya:** [T-02](tickets/T-02-pasang-breeze.md)
+
+## Cara Memperbarui
+
+1. Saat mulai: pindahkan baris ticket ke "Sedang Dikerjakan".
+2. Saat selesai: pindahkan ke "Selesai", isi tanggal (format `YYYY-MM-DD`) dan catatan singkat.
+3. Tambahkan satu baris pada "Riwayat".
+4. Perbarui angka pada baris Ringkasan dan tautan Ticket berikutnya.
+5. Ticket yang sengaja dilewati ditulis pada "Selesai" dengan catatan `DILEWATI: alasan`.
+
+## Sedang Dikerjakan
+
+| Ticket | Judul | Mulai | Catatan |
+| --- | --- | --- | --- |
+| _kosong_ | | | |
+
+## Selesai
+
+| Ticket | Judul | Tanggal selesai | Catatan |
+| --- | --- | --- | --- |
+| [T-01](tickets/T-01-inisialisasi-project.md) | Inisialisasi project Laravel, SQLite, dan Git | 2026-12-06 | Project Laravel 13.11.0 dengan SQLite, `.env`, `.env.example`, `.gitignore`, dan commit awal Git selesai. |
+
+## Belum Dikerjakan
+
+| Ticket | Judul | Fase | Dependensi |
+| --- | --- | --- | --- |
+| [T-02](tickets/T-02-pasang-breeze.md) | Pasang Laravel Breeze (stack Blade) | Fase 0 | T-01 |
+| [T-03](tickets/T-03-migrasi-basis-data.md) | Migrasi basis data: users, buku, peminjaman | Fase 1 | T-02 |
+| [T-04](tickets/T-04-layanan-aes-gcm.md) | Layanan enkripsi AES-GCM dan kunci data | Fase 2 | T-01 |
+| [T-05](tickets/T-05-model-factory-seeder.md) | Model, relasi, factory, dan seeder akun uji | Fase 1 | T-03, T-04 |
+| [T-06](tickets/T-06-login-registrasi.md) | Login berbasis username dan registrasi anggota | Fase 1 | T-05 |
+| [T-07](tickets/T-07-peran-admin.md) | Peran admin: middleware dan helper akses | Fase 1 | T-06 |
+| [T-08](tickets/T-08-profil-anggota.md) | Profil anggota dan kebijakan akses nomor telepon | Fase 2 | T-06, T-07 |
+| [T-09](tickets/T-09-crud-buku.md) | CRUD buku (khusus admin) | Fase 3 | T-07 |
+| [T-10](tickets/T-10-pencarian-buku.md) | Pencarian buku dengan query berparameter | Fase 3 | T-09 |
+| [T-11](tickets/T-11-manajemen-anggota.md) | Manajemen anggota (khusus admin) | Fase 3 | T-07, T-08 |
+| [T-12](tickets/T-12-peminjaman-daftar-tambah.md) | Peminjaman: daftar dan tambah | Fase 3 | T-07, T-09 |
+| [T-13](tickets/T-13-peminjaman-detail-ubah-hapus.md) | Peminjaman: detail, ubah, kembalikan, hapus | Fase 3 | T-12 |
+| [T-14](tickets/T-14-policy-peminjaman-idor.md) | Otorisasi peminjaman dengan Policy (anti-IDOR) | Fase 4 | T-13 |
+| [T-15](tickets/T-15-konfigurasi-sesi.md) | Konfigurasi cookie sesi dan logout | Fase 4 | T-06 |
+| [T-16](tickets/T-16-header-keamanan.md) | Header keamanan dan Content-Security-Policy dasar (opsional) | Fase 4 | T-13 |
+| [T-17](tickets/T-17-test-suite-keamanan.md) | Rangkuman test keamanan pada versi aman | Fase 4 | T-08, T-10, T-14, T-15 |
+| [T-18](tickets/T-18-rentan-sqli.md) | Versi rentan: SQL injection pada pencarian | Fase 5 | T-17 |
+| [T-19](tickets/T-19-rentan-xss.md) | Versi rentan: XSS pada catatan peminjaman | Fase 5 | T-17 |
+| [T-20](tickets/T-20-rentan-idor.md) | Versi rentan: IDOR pada detail peminjaman | Fase 5 | T-17 |
+| [T-21](tickets/T-21-dokumentasi-bukti.md) | Susun dokumentasi bukti dan perbandingan sebelum-sesudah | Fase 6 | T-18, T-19, T-20 |
+| [T-22](tickets/T-22-tabel-risiko.md) | Tabel risiko (syarat 1) | Fase 6 | T-17 |
+| [T-23](tickets/T-23-readme-finalisasi.md) | README, pemeriksaan akhir, dan paket pengumpulan | Fase 6 | T-21, T-22 |
+
+## Riwayat
+
+| Tanggal | Ticket | Kejadian |
+| --- | --- | --- |
+| 2026-12-06 | - | Dokumentasi disusun ulang untuk Laravel dan SQLite (PRD v2.0, ticket, AGENTS.md). |
+| 2026-12-06 | T-01 | Inisialisasi project Laravel, konfigurasi SQLite, `.env.example`, `.gitignore`, dan commit awal Git. |
