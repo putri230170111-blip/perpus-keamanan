@@ -24,6 +24,6 @@ Menampilkan nomor telepon terdekripsi hanya kepada pemilik data atau admin.
 
 ## Checklist Penyelesaian
 
-- [ ] Telepon terbaca di aplikasi oleh pemilik dan admin, tidak terbaca di SQLite.
-- [ ] Anggota lain tidak dapat memperoleh telepon anggota yang bukan miliknya.
-- [ ] Test lulus, commit dibuat, PROGRESS.md diperbarui.
+- [x] Telepon terbaca di aplikasi oleh pemilik dan admin, tidak terbaca di SQLite.
+- [x] Anggota lain tidak dapat memperoleh telepon anggota yang bukan miliknya.
+- [x] Test lulus, commit dibuat, PROGRESS.md diperbarui.

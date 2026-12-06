@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Services\AesGcmService;
 use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\HasMany;
@@ -64,5 +65,13 @@ class User extends Authenticatable
     public function isAdmin(): bool
     {
         return $this->role === 'admin';
+    }
+
+    /**
+     * Dekripsi nomor telepon hanya saat dipanggil secara eksplisit.
+     */
+    public function teleponTerdekripsi(): string
+    {
+        return app(AesGcmService::class)->decrypt($this->telepon_enc);
     }
 }

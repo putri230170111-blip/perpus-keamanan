@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 7 selesai, 0 sedang dikerjakan, 16 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 8 selesai, 0 sedang dikerjakan, 15 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-08](tickets/T-08-profil-anggota.md)
+**Ticket berikutnya:** [T-09](tickets/T-09-crud-buku.md)
 
 ## Cara Memperbarui
 
@@ -31,12 +31,12 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | [T-05](tickets/T-05-model-factory-seeder.md) | Model, relasi, factory, dan seeder akun uji | 2026-12-06 | Model `User`, `Buku`, `Peminjaman`, factory, dan `DatabaseSeeder` (3 akun uji, 15 buku, 4 peminjaman) selesai. |
 | [T-06](tickets/T-06-login-registrasi.md) | Login berbasis username dan registrasi anggota | 2026-12-06 | Login & registrasi memakai `username`, `telepon` terenkripsi AES-GCM, fitur email/reset dihapus, 26 test lulus. |
 | [T-07](tickets/T-07-peran-admin.md) | Peran admin: middleware dan helper akses | 2026-12-06 | Middleware `EnsureAdmin` (alias `admin`), navigasi sesuai peran, dan 3 test `PeranAdminTest` lulus (total 29 test). |
+| [T-08](tickets/T-08-profil-anggota.md) | Profil anggota dan kebijakan akses nomor telepon | 2026-12-06 | `UserPolicy`, dekripsi eksplisit, halaman `/profil`, enkripsi ulang, dan test akses telepon selesai (total 34 test). |
 
 ## Belum Dikerjakan
 
 | Ticket | Judul | Fase | Dependensi |
 | --- | --- | --- | --- |
-| [T-08](tickets/T-08-profil-anggota.md) | Profil anggota dan kebijakan akses nomor telepon | Fase 2 | T-06, T-07 |
 | [T-09](tickets/T-09-crud-buku.md) | CRUD buku (khusus admin) | Fase 3 | T-07 |
 | [T-10](tickets/T-10-pencarian-buku.md) | Pencarian buku dengan query berparameter | Fase 3 | T-09 |
 | [T-11](tickets/T-11-manajemen-anggota.md) | Manajemen anggota (khusus admin) | Fase 3 | T-07, T-08 |
@@ -65,3 +65,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | T-05 | Perbarui `User`, buat model `Buku` & `Peminjaman`, factory data fiktif, dan `DatabaseSeeder` (akun uji via `.env`). |
 | 2026-12-06 | T-06 | Sesuaikan login & registrasi ke `username`, enkripsi telepon pada registrasi, hapus verifikasi email/reset password, dan feature test lulus. |
 | 2026-12-06 | T-07 | Buat middleware `EnsureAdmin` (alias `admin`), navigasi sesuai peran, dan feature test akses admin/anggota. |
+| 2026-12-06 | T-08 | Tambah `UserPolicy` untuk akses telepon, metode dekripsi eksplisit, halaman profil, enkripsi ulang dengan nonce baru, dan test keamanan. |
