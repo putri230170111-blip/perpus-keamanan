@@ -24,7 +24,7 @@ Admin dapat mengelola data buku; anggota dapat melihat katalog.
 
 ## Checklist Penyelesaian
 
-- [ ] Admin dapat menambah, melihat, mengubah, dan menghapus buku.
-- [ ] Anggota hanya bisa melihat daftar dan detail.
-- [ ] Validasi menolak data tidak wajar.
-- [ ] Test lulus, commit dibuat, PROGRESS.md diperbarui.
+- [x] Admin dapat menambah, melihat, mengubah, dan menghapus buku.
+- [x] Anggota hanya bisa melihat daftar dan detail.
+- [x] Validasi menolak data tidak wajar.
+- [x] Test lulus, commit dibuat, PROGRESS.md diperbarui.
