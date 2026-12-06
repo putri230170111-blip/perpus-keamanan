@@ -2,9 +2,9 @@
 
 Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ticket dimulai atau selesai, dan selalu di-commit pada branch `main`.
 
-**Ringkasan:** 13 selesai, 0 sedang dikerjakan, 10 belum dikerjakan (dari 23 ticket).
+**Ringkasan:** 14 selesai, 0 sedang dikerjakan, 9 belum dikerjakan (dari 23 ticket).
 
-**Ticket berikutnya:** [T-13](tickets/T-13-peminjaman-detail-ubah-hapus.md)
+**Ticket berikutnya:** [T-15](tickets/T-15-konfigurasi-sesi.md)
 
 ## Cara Memperbarui
 
@@ -37,6 +37,7 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | [T-11](tickets/T-11-manajemen-anggota.md) | Manajemen anggota (khusus admin) | 2026-12-06 | Controller, route admin, detail telepon via policy, ubah/hapus anggota, larangan hapus diri sendiri, dan 4 test selesai (total 45 test). |
 | [T-12](tickets/T-12-peminjaman-daftar-tambah.md) | Peminjaman: daftar dan tambah | 2026-12-06 | Daftar berbasis peran, pencatatan transaksi dengan penguncian stok, `user_id` dari sesi, escape catatan Blade, dan 4 test selesai (total 49 test). |
 | [T-13](tickets/T-13-peminjaman-detail-ubah-hapus.md) | Peminjaman: detail, ubah, kembalikan, hapus | 2026-12-06 | Halaman detail/edit, pengembalian dan penghapusan berbasis transaksi, sinkronisasi stok, TODO T-14, dan 4 test selesai (total 53 test). |
+| [T-14](tickets/T-14-policy-peminjaman-idor.md) | Otorisasi peminjaman dengan Policy (anti-IDOR) | 2026-12-06 | `PeminjamanPolicy` untuk pemilik/admin, pengecekan pada show/edit/update/kembalikan/delete, 403 lintas anggota, dan 2 test selesai (total 55 test). |
 
 ## Belum Dikerjakan
 
@@ -72,3 +73,4 @@ Catatan status pengerjaan ticket. Diperbarui oleh AI Agent setiap kali sebuah ti
 | 2026-12-06 | T-11 | Tambah manajemen anggota khusus admin, pembaruan telepon terenkripsi, cascade delete, dan test otorisasi. |
 | 2026-12-06 | T-12 | Tambah daftar dan pencatatan peminjaman, pembatasan anggota, transaksi stok, validasi stok tersedia, escape XSS, dan test fitur. |
 | 2026-12-06 | T-13 | Tambah detail/edit peminjaman, pengembalian dan penghapusan transaksi, sinkronisasi stok, serta penandaan TODO T-14. |
+| 2026-12-06 | T-14 | Tambah `PeminjamanPolicy`, daftar aktifkan di `AppServiceProvider`, terapkan otorisasi show/edit/update/kembalikan/delete, dan uji IDOR lintas anggota. |

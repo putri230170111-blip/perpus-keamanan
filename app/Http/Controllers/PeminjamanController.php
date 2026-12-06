@@ -76,7 +76,7 @@ class PeminjamanController extends Controller
 
     public function show(Peminjaman $peminjaman): View
     {
-        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        $this->authorize('view', $peminjaman);
         $peminjaman->load(['buku', 'user']);
 
         return view('peminjaman.show', compact('peminjaman'));
@@ -84,7 +84,7 @@ class PeminjamanController extends Controller
 
     public function edit(Peminjaman $peminjaman): View
     {
-        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        $this->authorize('update', $peminjaman);
         $peminjaman->load(['buku', 'user']);
 
         return view('peminjaman.edit', compact('peminjaman'));
@@ -92,7 +92,7 @@ class PeminjamanController extends Controller
 
     public function update(UpdatePeminjamanRequest $request, Peminjaman $peminjaman): RedirectResponse
     {
-        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        $this->authorize('update', $peminjaman);
         $validated = $request->validated();
 
         try {
@@ -143,7 +143,7 @@ class PeminjamanController extends Controller
 
     public function kembalikan(Peminjaman $peminjaman): RedirectResponse
     {
-        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        $this->authorize('update', $peminjaman);
         DB::transaction(function () use ($peminjaman) {
             $peminjaman = Peminjaman::query()
                 ->whereKey($peminjaman->id)
@@ -170,7 +170,7 @@ class PeminjamanController extends Controller
 
     public function destroy(Peminjaman $peminjaman): RedirectResponse
     {
-        // TODO T-14: Periksa kepemilikan peminjaman dengan PeminjamanPolicy.
+        $this->authorize('delete', $peminjaman);
         DB::transaction(function () use ($peminjaman) {
             $peminjaman = Peminjaman::query()
                 ->whereKey($peminjaman->id)

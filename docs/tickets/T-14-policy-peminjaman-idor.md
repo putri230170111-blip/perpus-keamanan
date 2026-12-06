@@ -24,7 +24,7 @@ Menutup celah IDOR: setiap permintaan data peminjaman diperiksa kepemilikannya d
 
 ## Checklist Penyelesaian
 
-- [ ] Akses lintas pengguna ditolak dengan 403 pada show, edit, update, dan delete.
-- [ ] Admin tetap dapat mengakses semua data.
-- [ ] Test IDOR lulus.
-- [ ] Commit dibuat, PROGRESS.md diperbarui.
+- [x] Akses lintas pengguna ditolak dengan 403 pada show, edit, update, dan delete.
+- [x] Admin tetap dapat mengakses semua data.
+- [x] Test IDOR lulus.
+- [x] Commit dibuat, PROGRESS.md diperbarui.
